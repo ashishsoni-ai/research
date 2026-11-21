@@ -1,5 +1,7 @@
 # Hanzo Research (Go)
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/research&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/research&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/research&ref=main&action=deploy)
+
 The Go client for `/v1/research`: record an experiment as a falsifiable test — hypothesis,
 attempts, verdict — and query the evidence back.
 
